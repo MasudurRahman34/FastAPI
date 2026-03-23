@@ -8,7 +8,7 @@ from api.v1.api import router as api_router
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     print("Starting Up application")
-    create_tables()
+    # create_tables()
     print("Database table created successfully")
     yield
     print("Shutting Down Application")
